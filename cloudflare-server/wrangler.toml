@@ -5,4 +5,4 @@ compatibility_date = "2026-01-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "zetskins"
-database_id = "PASTE_YOUR_DATABASE_ID_HERE"
+database_id = "9bdc3828-438f-4239-b8be-1904819a01aa"
