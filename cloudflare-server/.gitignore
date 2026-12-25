@@ -1,0 +1,4 @@
+signing-key.txt
+node_modules/
+.wrangler/
+.dev.vars
